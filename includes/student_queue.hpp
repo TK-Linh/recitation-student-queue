@@ -13,6 +13,7 @@ public:
   StudentQueue& operator=(const StudentQueue&);
   void Enqueue(const Student& student);
   void Dequeue();
+  void CopyFrom(const StudentQueue& other)
   Student Front() const;
   void Display() const;
 

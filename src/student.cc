@@ -11,5 +11,8 @@ double Student::GetAttendancePercentage() const {
 }
 bool Student::operator<(const Student& other) const {
   // TODO
-  return true;
+  if (attendancePercentage_ == other.attendancePercentage_) {
+    return (gpa_ >= other.gpa_);
+  }
+  return (attendancePercentage_ < other.attendancePercentage_);
 }
